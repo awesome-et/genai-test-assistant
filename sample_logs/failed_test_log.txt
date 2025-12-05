@@ -1,0 +1,7 @@
+[INFO] Clicking on Login button
+[ERROR] ElementNotFound: Unable to locate element using xpath //button[@id='login']
+[INFO] Retrying...
+[ERROR] ElementNotFound again on retry
+Test Failed: Element not found
+Stacktrace:
+org.openqa.selenium.NoSuchElementException
